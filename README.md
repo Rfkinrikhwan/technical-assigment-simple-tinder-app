@@ -1,50 +1,98 @@
-# Welcome to your Expo app 👋
+# Tinder Clone - Mobile App Assignment
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native mobile application built with Expo that demonstrates a Tinder-like swipe interface.
 
-## Get started
+## 📋 Assignment Overview
 
-1. Install dependencies
+This project is a mobile application assignment that implements core dating app functionality including profile browsing with swipe gestures and match management.
+
+## � Tech Stack
+
+- **React Native** (0.81.5)
+- **Expo** (~54.0.25)
+- **TypeScript** (~5.9.2)
+- **React Native Reanimated** (~4.1.1) - For animations
+- **React Native Gesture Handler** (~2.28.0) - For swipe gestures
+- **TanStack React Query** (^5.90.11) - Data fetching and caching
+- **Recoil** (^0.7.7) - State management
+- **Expo Router** (~6.0.15) - Navigation
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v16 or higher)
+- npm or yarn
+- Expo Go app (for testing on physical devices) or iOS Simulator/Android Emulator
+
+### Installation
+
+1. **Clone the repository**
+
+   ```bash
+   git clone <repository-url>
+   cd tinder-clone
+   ```
+
+2. **Install dependencies**
 
    ```bash
    npm install
    ```
 
-2. Start the app
+3. **Start the development server**
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Run the app**
+   - Press `i` for iOS simulator
+   - Press `a` for Android emulator
+   - Scan QR code with Expo Go app for physical device
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### Alternative Commands
 
 ```bash
-npm run reset-project
+# Run on iOS
+npm run ios
+
+# Run on Android
+npm run android
+
+# Run on Web
+npm run web
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 📁 Project Structure
 
-## Learn more
+```
+tinder-clone/
+├── app/                    # Application screens and routing
+│   └── (tabs)/            # Tab navigation
+├── components/            # Reusable components
+│   ├── atoms/            # Basic components
+│   ├── molecules/        # Composite components
+│   └── organisms/        # Complex components
+├── hooks/                # Custom React hooks
+├── lib/                  # API utilities
+├── constants/            # App constants
+└── types/               # TypeScript definitions
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🔧 Configuration
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Update the API endpoint in `lib/endpoint.ts` if needed:
 
-## Join the community
+```typescript
+const API_BASE_URL = "your-api-url-here";
+```
 
-Join our community of developers creating universal apps.
+## 📱 Platform Support
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- ✅ iOS
+- ✅ Android
+
+---
+
+**Note**: This is an assignment project for demonstration purposes.
